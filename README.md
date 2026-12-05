@@ -10,3 +10,6 @@ A free-first, mobile-friendly bilingual subtitle editor. Select a local video, t
 ## Notes
 
 The first run downloads model/runtime assets and may use substantial memory. Browser support and phone performance vary. Automatic speech recognition can be inaccurate for songs; review text before exporting. Translation currently uses the public MyMemory endpoint and depends on availability and usage limits. This is an experimental web app, not an Android APK yet.
+
+
+Latest deployment note: improved Whisper model selection, subtitle timestamp normalization, and Turkish-to-Persian translation language mapping.
