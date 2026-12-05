@@ -13,3 +13,5 @@ The first run downloads model/runtime assets and may use substantial memory. Bro
 
 
 Latest deployment note: improved Whisper model selection, subtitle timestamp normalization, and Turkish-to-Persian translation language mapping.
+
+UI fix: original subtitle textarea uses source-language direction and transcript segments are sorted by start time.
