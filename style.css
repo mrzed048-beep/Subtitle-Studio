@@ -6,3 +6,5 @@
 .editDetails{margin:12px 0}.editDetails summary{cursor:pointer;padding:12px;background:#0d1727;border:1px solid #40506a;border-radius:10px;color:#bfdbfe;font-size:13px}.editDetails[open] summary{margin-bottom:10px}.editDetails #segments{max-height:420px;overflow:auto;padding-right:2px}
 
 #download:not([href]){opacity:.5;pointer-events:none;cursor:not-allowed}
+
+.captionOverlay{max-height:32%;overflow:hidden;align-content:flex-end}.captionOverlay div{max-width:92%;max-height:4.5em;overflow:hidden;font-size:clamp(13px,3.2vw,19px);line-height:1.35}
