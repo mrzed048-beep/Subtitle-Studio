@@ -4,6 +4,13 @@ import { toBlobURL } from '@ffmpeg/util';
 
 env.allowLocalModels = false;
 env.useBrowserCache = true;
+// Ask the browser to keep downloaded AI model files in persistent storage.
+// Transformers.js uses the Cache API when useBrowserCache is enabled.
+if (typeof navigator !== 'undefined' && navigator.storage?.persist) {
+  navigator.storage.persist().then(granted => {
+    console.info('Persistent model cache:', granted ? 'granted' : 'not granted');
+  }).catch(err => console.warn('Persistent storage request failed:', err));
+}
 const $ = id => document.getElementById(id);
 const targetLanguageName=()=>({fa:'فارسی',en:'انگلیسی',tr:'ترکی',ar:'عربی',de:'آلمانی',es:'اسپانیایی',fr:'فرانسوی',ru:'روسی'}[$('targetLang').value]||'انتخاب‌نشده');
 function updateTargetLanguageLabel(){const name=targetLanguageName();const notice=$('translationTargetNotice');if(notice)notice.textContent='زبان مقصد ترجمه: '+name;$('translate').textContent='ترجمه به زبان مقصد: '+name;}
