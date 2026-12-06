@@ -6,7 +6,7 @@ env.allowLocalModels = false;
 env.useBrowserCache = true;
 const $ = id => document.getElementById(id);
 const targetLanguageName=()=>({fa:'فارسی',en:'انگلیسی',tr:'ترکی',ar:'عربی',de:'آلمانی',es:'اسپانیایی',fr:'فرانسوی',ru:'روسی'}[$('targetLang').value]||'انتخاب‌نشده');
-function updateTargetLanguageLabel(){const name=targetLanguageName();const notice=$('translationTargetNotice');if(notice)notice.textContent='زبان مقصد ترجمه: '+name;$('translate').textContent='ترجمه انتخاب‌شده به '+name;}
+function updateTargetLanguageLabel(){const name=targetLanguageName();const notice=$('translationTargetNotice');if(notice)notice.textContent='زبان مقصد ترجمه: '+name;$('translate').textContent='ترجمه به زبان مقصد: '+name;}
 let videoFile=null, videoBytes=null, videoUrl=null, outputUrl=null, rows=[], transcriber=null, ffmpeg=null;
 const progress = (task,s,p=null)=>{const label=$(task+'Status'),bar=$(task+'Progress');if(label)label.textContent=s;if(bar&&p!==null)bar.style.width=Math.max(0,Math.min(100,p))+'%';};
 const time = n => {const h=Math.floor(n/3600),m=Math.floor(n%3600/60),s=Math.floor(n%60),ms=Math.floor((n-Math.floor(n))*1000);return [h,m,s].map(x=>String(x).padStart(2,'0')).join(':')+','+String(ms).padStart(3,'0')};
